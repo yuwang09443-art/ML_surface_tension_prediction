@@ -1,0 +1,1019 @@
+name,TempK,Sigma,SMILES
+1-bromopropane,283.0,27.08,CCCBr
+propyl cinnamate,353.0,30.77,CCCOC(=O)C=CC1=CC=CC=C1
+(2-iodoethyl)-benzene,323.0,37.5,C1=CC=C(C=C1)CCI
+tripropylamine,303.0,21.95,CCCN(CCC)CCC
+3-hexanol,348.0,19.67,CCCC(CC)O
+"ethyl 2,2-diethylacetoacetate",313.0,26.29,CCC(CC)(C(=O)C)C(=O)OCC
+alpha-bromotoluene,323.0,28.33,C1=CC=C(C=C1)CBr
+pentaethylene glycol mono-octyl ether,293.0,32.17,CCCCCCCCOCCOCCOCCOCCOCCO
+1-phenyl-2-butanone,313.0,34.46,CCC(=O)CC1=CC=CC=C1
+3-ethoxypropionitrile,303.0,30.53,CCOCCC#N
+Propyl Sulfate,363.0,25.59,CCCOS(=O)(=O)[O-]
+pentylbenzene,373.0,22.0,CCCCCC1=CC=CC=C1
+2-pentylnaphthalene,313.0,32.93,CCCCCC1=CC2=CC=CC=C2C=C1
+N-Ethyl-N-nitrosoaniline,288.0,41.71,CCN(C1=CC=CC=C1)N=O
+hexyl acetate,283.0,27.47,CCCCCCOC(=O)C
+1-methylcyclohexene,303.0,25.49,CC1=CCCCC1
+"1,1,3-trimethylcyclohexane",293.0,23.5,CC1CCCC(C1)(C)C
+diethyl benzylmalonate,303.0,34.24,CCOC(=O)C(CC1=CC=CC=C1)C(=O)OCC
+glycerol trielaidate,373.0,20.18,CCCCCCCCC=CCCCCCCCC(=O)OCC(COC(=O)CCCCCCCC=CCCCCCCCC)OC(=O)CCCCCCCC=CCCCCCCCC
+butyl butylxanthate,298.0,31.43,CCCCOC(=S)SCCCC
+isobutyl butyrate,283.0,23.63,CCCC(=O)OCC(C)C
+trichloronitromethane,263.0,36.32,C([N+](=O)[O-])(Cl)(Cl)Cl
+2-iodopropane,313.0,24.92,CC(C)I
+"4-(2,6,6-trimethyl-2-cyclohexen-1-yl)-2-butanol",333.0,27.6,CC1=CCCC(C1CCC(C)O)(C)C
+trans-hexahydro-2-indanone,333.0,31.32,C1CCC2CC(=O)CC2C1
+"2,2,4-trimethylhexane",303.0,19.67,CCC(C)CC(C)(C)C
+ethyl pentyl carbonate,298.0,26.56,CCCCCOC(=O)OCC
+2-tertbutylnaphthalene,313.0,32.5,CC(C)(C)C1=CC2=CC=CC=C2C=C1
+2(10)-pinene,393.0,18.27,CC1(C2CCC(=C)C1C2)C
+N-nitrosodihexylamine,363.0,24.25,CCCCCCN(CCCCCC)N=O
+4-methyl-2-pentanol,358.0,17.69,CC(C)CC(C)O
+anisole,323.0,32.09,COC1=CC=CC=C1
+dicyclohexylamine,313.0,31.8,C1CCC(CC1)NC2CCCCC2
+iodomethane,283.0,32.85,CI
+acetaldehyde,313.0,18.46,CC=O
+trimethyl orthophosphate,323.0,34.07,COP(=O)(OC)OC
+methyl phenyl sulfide,303.0,39.1,CSC1=CC=CC=C1
+"2,2,4,4-tetramethylpentane",293.0,20.37,CC(C)(C)CC(C)(C)C
+4-hydroxyacetophenone,393.0,40.93,CC(=O)C1=CC=C(C=C1)O
+dibutyl suberate,333.0,28.93,CCCCOC(=O)CCCCCCC(=O)OCCCC
+butyl cyclobutane,303.0,28.37,CCCCC1CCC1
+hexyl formate,343.0,22.03,CCCCCCOC=O
+"1,5-dibromopentane",293.0,40.56,C(CCBr)CCBr
+tripropyl orthophosphate,393.0,20.13,CCCOP(=O)(OCCC)OCCC
+propionaldehyde oxime,313.0,27.7,CCC=NO
+"2,3,3-trimethylpentane",343.0,17.03,CCC(C)(C)C(C)C
+methyl nicotinate,358.0,33.72,COC(=O)C1=CN=CC=C1
+dipropyl phosphonate,293.0,29.25,CCCO[P+](=O)OCCC
+2-octylnaphthalene,333.0,30.49,CCCCCCCCC1=CC2=CC=CC=C2C=C1
+propyl fumarate,313.0,29.09,CCCOC(=O)C=CC(=O)O
+propyl nitrate,318.0,24.1,CCCO[N+](=O)[O-]
+nitrobenzene,393.0,32.46,C1=CC=C(C=C1)[N+](=O)[O-]
+1-bromoheptane,303.0,27.79,CCCCCCCBr
+ethyl sulfite,333.0,25.25,CCOS(=O)OCC
+diisopentyl oxalate,283.0,28.89,CC(C)CCOC(=O)C(=O)OCCC(C)C
+"2,2,3-trimethylpentane",333.0,14.86,CCC(C)C(C)(C)C
+alpha-bromotoluene,343.0,25.67,C1=CC=C(C=C1)CBr
+m-fluorotoluene,313.0,27.28,CC1=CC(=CC=C1)F
+p-methoxybenzene,333.0,32.5,COC1=CC=C(C=C1)
+isopropyl sulfide,293.0,23.18,CC(C)SC(C)C
+bicyclohexane,323.0,29.88,C1CCC(CC1)C2CCCCC2
+buty glycolate,293.0,30.43,CCCCOC(=O)CO
+2-chloropropane,283.0,20.49,CC(C)Cl
+1-nitropropane,333.0,26.53,CCC[N+](=O)[O-]
+"2,5-xylenol",373.0,28.22,CC1=CC(=C(C=C1)C)O
+1-bromopentane,333.0,23.22,CCCCCBr
+11-decyldocosane,293.0,30.2,CCCCCCCCCCCC(CCCCCCCCCC)CCCCCCCCCC
+1-vinylnaphthalene,413.0,31.18,C=CC1=CC=CC2=CC=CC=C21
+benzenesulfonyl fluoride,323.0,34.39,C1=CC=C(C=C1)S(=O)(=O)F
+dihexyl ethyl phosphonate,333.0,25.32,CCCCCCOP(CC)OCCCCCC
+hexyl 3-methoxypropionate,358.0,23.05,CCCCCCOC(=O)CCOC
+Tetrahydrofurfuryl alcohol,413.0,25.85,C1CC(OC1)CO
+Propyl propioate,293.0,24.74,CCC(=O)OCCC
+ethylenediamine,303.0,40.58,C(CN)N
+1-dodecene,313.0,23.82,CCCCCCCCCCC=C
+Ethyl thiosulfite,291.0,30.56,CCOS(=S)OCC
+isopropylcyclohexane,333.0,22.51,CC(C)C1CCCCC1
+2-hexanone,308.0,24.36,CCCCC(=O)C
+4-nitro-o-toluidine,453.0,37.01,CC1=C(C=CC(=C1)[N+](=O)[O-])N
+butyl orthoformate,318.0,23.45,CCCCOC(OCCCC)OCCCC
+propionaldehyde oxime,333.0,25.59,CCC=NO
+dimethyl pimelate,283.0,36.6,COC(=O)CCCCCC(=O)OC
+dihexyl carbonate,333.0,24.65,CCCCCCOC(=O)OCCCCCC
+p-hydroxybenzaldehyde,363.0,45.84,C1=CC(=CC=C1C=O)O
+"1,1-diethylhydrazine",303.0,23.83,CCN(CC)N
+phenyl salicylate,318.0,40.81,C1=CC=C(C=C1)OC(=O)C2=CC=CC=C2O
+1-fluoro-octane,323.0,21.22,CCCCCCCCF
+"2,5-dimethylheptane",313.0,19.49,CCC(C)CCC(C)C
+isopropanol,333.0,18.17,CC(C)O
+"ethyl trans-3,3-dimethyl-1,2-cyclopropanedicarboxylate",343.0,25.49,CC(C)1C(C1C(=O)OCC)C(=O)OCCÊ
+benzoyl chloride,373.0,30.5,C1=CC=C(C=C1)C(=O)Cl
+diethyl O-nonanoyl-l-malate,373.0,23.21,CCCCCCCCCC(=O)OC(C(=O)OCC)C(O)C(=O)OCC
+ethyl chloroacetate,313.0,29.47,CCOC(=O)CCl
+1-iodohexadecane,373.0,25.69,CCCCCCCCCCCCCCCCI
+"1,6-diiodohexane",333.0,39.89,C(CCCI)CCI
+"ethyl 1,1-cyclopentanediacetate",298.0,32.41,CCOC(=O)CC1CCCC1C(=O)OCC
+dihexyloxymethane,293.0,27.02,CCCCCCOCOCCCCCC
+dibutyl sulfide,298.0,26.7,CCCCSCCCC
+"2,2-dimethylpentane",293.0,18.03,CCCC(C)(C)C
+dibutyl adipate,373.0,24.21,CCCCOC(=O)CCCCC(=O)OCCCC
+p-nitroanisole,393.0,36.72,COC1=CC=C(C=C1)[N+](=O)[O-]
+ethyl 3-propoxypropionate,358.0,21.13,CCCOCCC(=O)OCC
+2-propyl-pyridine,333.0,27.07,CCCC1=CC=CC=N1
+butyl methyl sulfide,343.0,21.03,CCCCSC
+"N,N-diethylaniline",343.0,29.31,CCN(CC)C1=CC=CC=C1
+decanenitrile,288.0,29.89,CCCCCCCCCC#N
+3-butoxypropionitrile,288.0,30.33,CCCCOCCC#N
+1-propane sulfonyl chloride,303.0,36.9,CCCS(=O)(=O)Cl
+propyl dichloroacetate,303.0,29.67,CCCOC(=O)C(Cl)Cl
+methyl dodecanoate,363.0,23.34,CCCCCCCCCCCC(=O)OC
+2-nitroresorcinol,453.0,29.67,C1=CC(=C(C(=C1)O)[N+](=O)[O-])O
+methyl carbamate,333.0,38.34,COC(=O)N
+propyl mesaconate,333.0,27.12,CCCC(=O)C=C(C)C(=O)O
+2-pentanol,333.0,19.94,CCCC(C)O
+diethyl pentylmalonate,353.0,23.44,CCCCCC(C(=O)OCC)C(=O)OCC
+1-fluoroheptane,373.0,14.6,CCCCCCCF
+phenyl acetonitrile,363.0,34.17,C1=CC=C(C=C1)CC#N
+1-chlorohexane,293.0,26.24,CCCCCCCl
+4-tert-butyl-pyridine,293.0,33.58,CC(C)(C)C1=CC=NC=C1
+3-methylcyclopentene,278.0,24.43,CC1CCC=C1
+hexyl thienyl ketone,358.0,28.96,CCCCCCC(=O)C1=CC=CS1
+pentyl isonicotinate,358.0,28.45,CCCCCOC(=O)C1=CC=NC=C1
+methyl 3-butynoate,323.0,29.16,COC(=O)CC#C
+ethyl trichloroacetate,283.0,31.9,CCOC(=O)C(Cl)(Cl)Cl
+Cyclohexene,343.0,20.67,C1CCC=CC1
+6-dodecanol,323.0,24.57,CCCCCCC(CCCCC)O
+N-Nitrosodipropylamine,353.0,25.81,CCCN(CCC)N=O
+3-propoxypropionitrile,323.0,27.57,CCCOCCC#N
+tripropyl orthophosphate,343.0,24.6,CCCOP(=O)(OCCC)OCCC
+Ethyl Acetate,303.0,22.81,CCOC(=O)C
+1-chloro-4-iodo-benzene,433.0,27.49,C1=CC(=CC=C1Cl)I
+fluoronitromethane,293.0,25.15,C([N+](=O)[O-])F
+Ethyl 2-cyano-3-methylbutyrate,298.0,30.01,CCOC(=O)C(C#N)C(C)C
+1-pentyl butyrate,353.0,20.66,CCCCCOC(=O)CCC
+p-methoxyphenol,353.0,38.3,COC1=CC=C(C=C1)O
+phenol,413.0,28.59,C1=CC=C(C=C1)O
+dichloroacetic acid,293.0,35.9,C(C(=O)O)(Cl)Cl
+2-butanone ketazine,353.0,20.77,CCC(=NN=C(C)CC)C
+dipropyl octylphosphonate,358.0,23.23,CCCCCCCCP(=O)(OCCC)OCCC
+1-fluorohexane,293.0,21.41,CCCCCCF
+1-eicosene,343.0,24.9,CCCCCCCCCCCCCCCCCCC=C
+pyrimidine,313.0,28.81,C1=CN=CN=C1
+eicosane,323.0,26.38,CCCCCCCCCCCCCCCCCCCC
+1-decanol,293.0,28.88,CCCCCCCCCCO
+formic acid,288.0,38.22,C(=O)O
+pentyl phenyl ether,363.0,25.17,CCCCCOC1=CC=CC=C1
+1-bromo-3-methylbutane,283.0,27.1,CC(C)CCBr
+3-ethylpentane,293.0,20.46,CCC(CC)CC
+"2,6-dibenzyl-m-cresol",323.0,38.12,CC1=C(CC2=CC=CC=C2)C(=C(C=C1)CC3=CC=CC=C3)O
+dipropoxymethane,288.0,23.74,CCCOCOCCC
+"1,4-oxathiane",358.0,34.28,C1CSCCO1
+1-fluoropentane,313.0,17.55,CCCCCF
+propyl dichloroacetate,283.0,31.81,CCCOC(=O)C(Cl)Cl
+4-heptanone oxime,303.0,27.06,CCCC(=NO)CCC
+6-nitro-o-toluidine,453.0,32.6,CC1=C(C(=CC=C1)[N+](=O)[O-])N
+cymene,323.0,24.44,CC1=CC=C(C=C1)C(C)C
+pentyl thienyl ketone,293.0,34.83,CCCCCC(=O)C1=CC=CS1
+"1,2,3-tribromopropane",308.0,43.56,C(C(CBr)Br)Br
+acetone O-methyloxime,288.0,23.38,CC(=NOC)C
+cyclobutanecarboxylic acid,353.0,27.47,C1CC(C1)C(=O)O
+methyl 9-decynoate,303.0,32.06,C#CCCCCCCCC(=O)OC
+methyl acetoacetate,283.0,34.04,CC(=O)CC(=O)OC
+tributyl orthophosphate,393.0,16.91,CCCCOP(=O)(OCCCC)OCCCC
+4-hexyl-pyridine,313.0,30.07,CCCCCCC1=CC=NC=C1
+dicumenylmethane,333.0,29.97,CC(C)C1=CC=CC=C1CC2=CC=CC=C2C(C)C
+5-dodecanol,323.0,25.03,CCCCCCCC(CCCC)O
+glycerol acetate,383.0,33.9,CC(=O)OCC(CO)O
+"methyl trans-decahydro-2,2-naphthalene diacetate",288.0,36.88,CC(=O)OC1CCC2CCCCC2C1C(=O)OC
+Isobutyl Cyanoacetate,373.0,24.5,CC(C)COC(=O)CC#N
+ethyl pyrotartate,293.0,29.8,COC(=O)CC(C)C(=O)OCC
+6-nitro-o-toluidine,393.0,37.9,CC1=C(C(=CC=C1)[N+](=O)[O-])N
+"ethyl 1,1,2,2-cyclopropanetetracarboxylate",363.0,27.75,CCOC(=O)C1(CC1(C(=O)OCC)C(=O)OCC)C(=O)OCC
+"2-Butyne-1,4-diol, dibutyrate",313.0,31.41,CCCC(=O)OCC#CCOC(=O)CCC
+ethyl sulfide,323.0,21.8,CCSCC
+ethyl 2-bromopropionate,283.0,31.43,CCOC(=O)C(C)Br
+Propyl thiosulfite,295.0,29.42,CCCOS(=S)OCCC
+"2,7-dimethyloctane",333.0,18.92,CC(C)CCCCC(C)C
+"4-(2,2,6-trimethylcyclohexyl)-2-butanol",333.0,27.83,CC1CCCC(C1CCC(C)O)(C)C
+"diethyl 1,1-cyclobutanedicarboxylate",293.0,31.54,CCOC(=O)C1(CCC1)C(=O)OCC
+"1,1-dimethylcyclopentane",293.0,21.73,CC1(CCCC1)C
+dipentyl ethyl phosphonate,313.0,26.34,CCCCCOP(CC)OCCCCC
+propyl 3-hexyloxypropionate,293.0,27.59,CCCCCCOCCC(=O)OCCC
+dibutyl suberate,353.0,27.01,CCCCOC(=O)CCCCCCC(=O)OCCCC
+propyl 3-methoxypropionate,333.0,24.43,CCCOC(=O)CCOC
+N-nitrosodipentylamine,293.0,30.24,CCCCCN(CCCCC)N=O
+"methyl 3-methyl-1,1-cyclopentanediacetate",298.0,32.12,COC(=O)CC1(C)CC(C)CC1C(=O)OC
+diethyl bromo-malonate,293.0,33.08,CCOC(=O)C(C(=O)OCC)Br
+propyl 3-butynoate,323.0,26.59,C#CCC(=O)OCCC
+tetrahydrothiophene oxide,293.0,49.49,C1CCS(=O)C1
+N-nitirosodiethylamine,303.0,30.67,CCN(CC)N=O
+"m-mentha-1,8-(9)-diene",403.0,16.31,CC1=CC(CC(C1)C(=C)C)C=C
+"1,1-diethylhydrazine",298.0,24.35,CCN(CC)N
+ethyl isovalerate,373.0,15.73,CCOC(=O)CC(C)C
+butyl isothiocyanate,303.0,29.42,CCCCN=C=S
+dioctyl phosphonate,293.0,28.97,CCCCCCCCO[P+](=O)OCCCCCCCC
+diethyl succinate,353.0,25.64,CCOC(=O)CCC(=O)OCC
+benzaldehyde,303.0,37.45,C1=CC=C(C=C1)C=O
+isobutyl formate,353.0,17.16,CC(C)COC=O
+Ethyl Palmitate,313.0,29.42,CCCCCCCCCCCCCCCC(=O)OCC
+4-hydroxyacetophenone,403.0,40.04,CC(=O)C1=CC=C(C=C1)O
+pimelonitrile,358.0,38.1,C(CCC#N)CCC#N
+acrylonitrile,323.0,23.69,C=CC#N
+nitroethane,323.0,28.95,CC[N+](=O)[O-]
+ethanesulfonic acid,308.0,42.86,CCS(=O)(=O)O
+ethane sulfonyl chloride,303.0,39.9,CCS(=O)(=O)Cl
+butyraldehyde oxime,363.0,22.44,CCCC=NO
+fluoronitromethane,283.0,26.37,C([N+](=O)[O-])F
+2-methyl-1-pentanol,368.0,19.2,CCCC(C)CO
+decylcyclopentane,363.0,23.14,CCCCCCCCCCC1CCCC1
+dodecane,373.0,18.28,CCCCCCCCCCCC
+3-hexanol,288.0,24.95,CCCC(CC)O
+isopropylcyclopentane,283.0,25.36,CC(C)C1CCCC1
+2-methoxyethyl orthophosphate,313.0,34.61,CCOCCOP(=O)(O)O
+diethyl sebacate,323.0,29.88,CCOC(=O)CCCCCCCCC(=O)OCC
+propyl orthoformate,338.0,20.67,CCCOC(OCCC)OCCC
+propionic acid,323.0,23.71,CCC(=O)O
+cyclopentanone,363.0,25.65,C1CCC(=O)C1
+"4-(2,6,6-trimethyl-1-cyclohexen-1-yl)-2-butanol acetate",283.0,30.55,CC1=C(C(CCC1)(C)C)CCC(C)OC(=O)C
+"2,6-dibenzyl-m-cresol",333.0,37.64,CC1=C(CC2=CC=CC=C2)C(=C(C=C1)CC3=CC=CC=C3)O
+1-chloropentane,323.0,21.71,CCCCCCl
+"2,2-dimethylpentane",343.0,13.24,CCCC(C)(C)C
+dipropyl suberate,303.0,30.96,CCCOC(=O)CCCCCCC(=O)OCCC
+ethyl butyrate,363.0,17.14,CCCC(=O)OCC
+2-(2-dodecyloxyethoxy)ethanol,293.0,30.6,CCCCCCCCCCCCOCCOCCO
+3-chloro-3-ethylhexane,273.0,28.08,CCCC(CC)(CC)Cl
+propyl bromoacetate,333.0,27.73,CCCOC(=O)CBr
+"4,4'-azoxydiphenetole ",439.8,28.8,CCOC1=CC=C(C=C1)N=[N+](C2=CC=C(C=C2)OCC)[O-]
+4-methylcyclohexanol,343.0,24.24,CC1CCC(CC1)O
+propyl mesaconate,353.0,25.23,CCCC(=O)C=C(C)C(=O)O
+diisopentyl sebacate,333.0,27.89,CC(C)CCOC(=O)CCCCCCCCC(=O)OCCC(C)C
+3-methylbutyl acetate,313.0,22.79,CC(C)CCOC(=O)C
+isobutyl isobutyrate,343.0,22.03,CC(C)COC(=O)C(C)C
+3-ethoxypropionitrile,323.0,28.55,CCOCCC#N
+2-butanone O-ethyloxime,343.0,18.32,CCC(=NOCC)C
+glycerol tributyrate,393.0,24.06,CCCC(=O)OCC(COC(=O)CCC)OC(=O)CCC
+butyl azodiformate,303.0,30.46,CC(C)(C)OC(=O)/N=N/C(=O)OC(C)(C)CÊ
+3-(ethylamino)-propionitrile,293.0,32.83,CCNCCC#N
+"1,1,2,2-tetrabromoethane",348.0,41.4,C(C(Br)Br)(Br)Br
+glycerol trihexanoate,393.0,24.22,CCCCCC(=O)OCC(COC(=O)CCCCC)OC(=O)CCCCC
+"3,3,4-trimethylhexane",323.0,20.39,CCC(C)C(C)(C)CC
+o-cresol,393.0,27.3,CC1=CC=CC=C1O
+"1,5-dichloropentane",358.0,28.25,C(CCCl)CCCl
+1-pentyl formate,363.0,18.88,CCCCCOC=O
+Lactonitrile,333.0,32.55,CC(C#N)O
+"2-propyn-1-ol, propionate",293.0,31.25,CCC(=O)OCC#C
+octane,333.0,17.81,CCCCCCCC
+6-benzyl-2-phenylphenol,323.0,41.48,C1=CC=C(C=C1)CC2=C(C(=CC=C2)C3=CC=CC=C3)O
+Ethyl salicylate,313.0,36.64,CCOC(=O)C1=CC=CC=C1O
+ethyl carbanilate,393.0,29.48,CCOC(=O)NC1=CC=CC=C1
+ethanol,323.0,19.89,CCO
+ethyl formate,313.0,21.21,CCOC=O
+dibutyl propylmalonate,313.0,26.68,CCCCOC(=O)C(CCC)C(=O)OCCCC
+trans-decahydronaphthalene,243.0,35.29,C1CCC2CCCCC2C1
+propyl 3-ethoxypropionate,333.0,23.5,CCCOC(=O)CCOCC
+propyl iodoacetate,363.0,26.93,CCCOC(=O)CI
+dipentyl oxalate,353.0,24.37,CCCCCOC(=O)C(=O)OCCCCC
+3-methylisoxazole,333.0,30.26,CC1=NOC=C1
+isopentyl disulfide,363.0,22.75,CC(C)CCSSCCC(C)C
+tridecane,333.0,22.5,CCCCCCCCCCCCC
+isobutylcyclohexane,283.0,26.8,CC(C)CC1CCCCC1
+dipropyl succinate,353.0,25.11,CCCOC(=O)CCC(=O)OCCC
+decylcyclopentane,353.0,24.02,CCCCCCCCCCC1CCCC1
+o-tolunitrile,353.0,30.88,CC1=CC=CC=C1C#N
+dipentyl carbonate,293.0,27.47,CCCCCOC(=O)OCCCCC
+trichlorotrifluoroethane ,313.0,15.3,C(C(Cl)(Cl)Cl)(F)(F)F
+2-furaldehyde,323.0,39.78,C1=COC(=C1)C=O
+methyl cinnamate,323.0,36.61,COC(=O)C=CC1=CC=CC=C1
+3-chloro-3-methylheptane,298.0,23.38,CCCCC(C)(CC)Cl
+2-propoxycyclohexanol,293.0,34.7,CCCOC1CCCCC1O
+heptyl 3-ethoxypropionate,358.0,22.65,CCCCCCCOC(=O)CCOCC
+o-bromotoluene,343.0,29.63,CC1=CC=CC=C1Br
+allyl succinate,333.0,29.51,C=CCOC(=O)CCC(=O)OCC=C
+ethyl lactate,313.0,26.79,CCOC(=O)C(C)O
+diethyl O-hexanoyl-l-malate,333.0,26.25,CCOC(=O)CC(O)C(OC(=O)CCCCCC)C(=O)OCC
+"2,11-dimethyl-2,11-dodecanediol",338.0,29.79,CC(C)(CCCCCCCCC(C)(C)O)O
+4-heptanone O-ethyloxime,298.0,24.23,CCCC(=NOCC)CCC
+isopentyl butyrate,293.0,25.48,CCCC(=O)OCCC(C)C
+propyl decanoate,363.0,22.16,CCCCCCCCCC(=O)OCCC
+alpha-ionone,343.0,27.46,CC1=CCCC(C1C=CC(=O)C)(C)C
+Methyl Palmitate,343.0,26.07,CCCCCCCCCCCCCCCC(=O)OC
+dimethyl glutarate,303.0,35.03,COC(=O)CCCC(=O)OC
+formamide,338.0,53.66,C(=O)N
+m-xylene,353.0,22.4,CC1=CC(=CC=C1)C
+diisobutyl carbonate,313.0,23.96,CC(C)COC(=O)OCC(C)C
+4-heptanone O-ethyloxime,313.0,22.74,CCCC(=NOCC)CCC
+cis-decahydronaphthalene,353.0,25.88,C1CCC2CCCCC2C1
+heptyl sulfide,333.0,26.07,CCCCCCCSCCCCCCC
+1-bromobutane,353.0,19.7,CCCCBr
+"2,2-dimethylhexane",313.0,17.84,CCCCC(C)(C)C
+1-bromopentane,323.0,24.26,CCCCCBr
+3-chloro-3-methylhexane,308.0,23.35,CCCC(C)(CC)Cl
+2-butanone O-propyloxime,353.0,17.74,CCCON=C(C)CC
+"2,3,4-trimethylhexane",283.0,23.73,CCC(C)C(C)C(C)C
+dimethyl phosphonate,313.0,35.21,CO[P+](=O)OC
+2-chlorothiophene,293.0,33.91,C1=CSC(=C1)Cl
+"methyl 1,1-cyclopentanediacetate",358.0,28.51,COC(=O)CC1(CCC1)CC(=O)OCÊ
+N-nitrosodipentylamine,313.0,28.58,CCCCCN(CCCCC)N=O
+"cis-1,2-dimethylcyclohexane",313.0,23.62,CC1CCCCC1C
+dibutyl phosphonate,313.0,26.8,CCCCO[P+](=O)OCCCC
+heptylamine,313.0,22.93,CCCCCCCN
+diheptyl ethyl phosphonate,333.0,25.68,CCCCCCCOP(CC)OCCCCCCC
+"methyl 1,1-cyclobutanedicarboxylate",293.0,35.11,C1(CCC1)C(=O)OC
+"2,4-dimethylhexane",323.0,17.33,CCC(C)CC(C)C
+3-methoxypropionitrile,288.0,36.47,COCCC#N
+propylene nitrate,318.0,41.7,CC(CO[N+](=O)[O-])O[N+](=O)[O-]
+butyl picolinate,333.0,32.05,CCCCOC(=O)C1=CC=CC=N1
+p-dichlorobenzene,363.0,26.75,C1=CC(=CC=C1Cl)Cl
+ethyl 3-pentyloxypropionate,293.0,27.36,CCCCCOCCC(=O)OCC
+ethyl propylcarbamate,343.0,28.28,CCCNC(=O)OCC
+1-Napthalene Methanol,373.0,39.04,C1=CC=C2C(=C1)C=CC=C2CO
+allyl butyrate,288.0,26.65,CCCC(=O)OCC=C
+"2-propyn-1-ol, hexanoate",293.0,29.46,CCCCCC(=O)OCC#C
+cyclohexanone,278.0,36.23,C1CCC(=O)CC1
+"2,2,3,4-tetramethylpentane",333.0,18.53,CC(C)C(C)C(C)(C)C
+ethyl cinnamate,333.0,33.72,CCOC(=O)C=CC1=CC=CC=C1
+4-dodecanol,333.0,24.53,CCCCCCCCC(CCC)O
+ethyl pentyl ether,313.0,20.22,CCCCCOCC
+propylnitrile,333.0,22.71,CCC#N
+propyl isobutyrate,323.0,20.75,CCCOC(=O)C(C)C
+diisopropyl succinate,313.0,26.38,CC(C)OC(=O)CCC(=O)OC(C)C
+heptyl 3-propoxypropionate,333.0,24.71,CCCCCCCOC(=O)CCOCCC
+"1,2,4-trimethylbenzene",303.0,28.68,CC1=CC(=C(C=C1)C)C
+tert-butyl acetate,343.0,16.98,CC(=O)OC(C)(C)C
+beta-ionone,303.0,32.51,CC1=C(C(CCC1)(C)C)C=CC(=O)C
+salicyladehyde,373.0,32.96,C1=CC=C(C(=C1)C=O)O
+hexyl 3-butoxypropionate,358.0,22.56,CCCCCCOC(=O)CCOCCCC
+dibutyl ethyl phosphonate,293.0,28.05,CCCCOP(CC)OCCCC
+"2,3-dimethyl-2-butanol",308.0,22.75,CC(C)C(C)(C)O
+tetrahydrothiophene oxide,358.0,41.43,C1CCS(=O)C1
+Paraldehyde,303.0,25.09,CC1OC(OC(O1)C)C
+acetone O-ethyloxime,293.0,22.48,CCON=C(C)C
+iodobenzene,413.0,25.8,C1=CC=C(C=C1)I
+cyclopentene,293.0,22.95,C1CC=CC1
+ethyl 3-pentyloxypropionate,313.0,25.71,CCCCCOCCC(=O)OCC
+"1,2-dimethoxy-4,5-dinitrobenzene",473.0,32.89,COC1=C(C=C(C(=C1)[N+](=O)[O-])[N+](=O)[O-])OC
+4-hydroxy-3-methoxybenzaldehyde,393.0,36.16,COC1=C(C=CC(=C1)C=O)O
+diisopropyl oxalate,313.0,26.41,CC(C)OC(=O)C(=O)OC(C)C
+p-hydroxybenzaldehyde,353.0,46.59,C1=CC(=CC=C1C=O)O
+butylamine,303.0,24.0,CCCCN
+"3,4-xylenol",348.0,28.92,CC1=C(C=C(C=C1)O)C
+hexylamine,288.0,26.76,CCCCCCN
+"ethyl 1,1-cyclohexanediacetate",338.0,29.22,CCOC(=O)CC1(CCCCC1)CC(=O)OCC
+methyl chloroacetate,333.0,30.08,COC(=O)CCl
+dipropyl methylmalonate,303.0,28.12,CCCOC(=O)C(C)C(=O)OCCC
+tert-butylamine,293.0,16.36,CC(C)(C)N
+2-ethoxyethyl orthophosphate,293.0,32.2,CCOCCOP(=O)(O)O
+isobutyl sulfite,363.0,20.96,C(C)CCOS(=O)OCC(C)CÊ
+methyl dichloroacetate,313.0,32.12,COC(=O)C(Cl)Cl
+triethyl aconitate,313.0,32.52,CCOC(=O)CC(=CC(=O)OCC)C(=O)OCC
+glycerol acetate,333.0,38.28,CC(=O)OCC(CO)O
+butyl ethyl sulfide,323.0,23.44,CCCCSCC
+Methyl Acetate,313.0,22.79,CC(=O)OC
+propyl valerate,303.0,24.79,CCCCC(=O)OCCC
+diisobutylamine,353.0,16.7,CC(C)CNCC(C)C
+pentyl 3-methoxypropionate,333.0,24.9,CCCCCOC(=O)CCOC
+1-chloro-4-iodo-benzene,383.0,32.6,C1=CC(=CC=C1Cl)I
+2-hexylthiophene,293.0,30.08,CCCCCCC1=CC=CS1
+"4-(2,6,6-trimethyl-1-cyclohexen-1-yl)-2-butanol acetate",313.0,27.92,CC1=C(C(CCC1)(C)C)CCC(C)OC(=O)C
+diethyl O-valeryl-l-malate,303.0,28.97,CCOC(=O)CC(O)C(=O)OCCC
+octanenitrile,363.0,22.39,CCCCCCCC#N
+1-chloro-octane,373.0,20.03,CCCCCCCCCl
+benzenesulfonyl chloride,403.0,30.96,C1=CC=C(C=C1)S(=O)(=O)Cl
+trifluoroacetic acid,333.0,10.57,C(=O)(C(F)(F)F)O
+1-phenyl-2-butanone,343.0,32.6,CCC(=O)CC1=CC=CC=C1
+p-chloranisole,333.0,42.6,COC1=CC=C(C=C1)Cl
+"dibutyl 1,1-cyclobutanedicarboxylate",373.0,22.86,CCCCOC(=O)C1(CCC1)C(=O)OCCCC
+propyl 3-propoxypropionate,293.0,26.99,CCCOCCC(=O)OCCC
+glycerol tripalmitate,403.0,23.52,CCCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCCCCCCCCCC)OC(=O)CCCCCCCCCCCCCCC
+1-pentylnaphthalene,358.0,29.22,CCCCCC1=CC=CC2=CC=CC=C21
+1-heptyne,313.0,20.59,CCCCCC#C
+p-methylanisole,313.0,31.92,CC1=CC=C(C=C1)OC
+"methyl 1,1-cyclopentanediacetate",328.0,31.68,COC(=O)CC1(CCC1)CC(=O)OCÊ
+Ethylbenzene,293.0,29.29,CCC1=CC=CC=C1
+dimethyl carbonate,303.0,27.91,COC(=O)OC
+"1,1-dipropylhydrazine",303.0,24.15,CCCN(CCC)N
+diethyl methylmalonate,283.0,31.0,CCOC(=O)C(C)C(=O)OCC
+glycerol trihexanoate,333.0,27.64,CCCCCC(=O)OCC(COC(=O)CCCCC)OC(=O)CCCCC
+"1,1-dimethylcyclohexane",293.0,24.13,CC1(CCCCC1)C
+"1,1-diethylhydrazine",293.0,24.87,CCN(CC)N
+3-methylcyclopentadecanone,293.0,34.59,CC1CCCCCCCCCCCCC(=O)C1
+propyl pyrotartate,313.0,27.71,CCCOC(=O)CC(C)C(=O)O
+2-butanone O-ethyloxime,353.0,17.23,CCC(=NOCC)C
+butyl ethyl carbonate,298.0,26.22,CCCCOC(=O)OCC
+"1,2-dimethoxycyclohexane",293.0,34.2,COC1CCCCC1OC
+benzoyl chloride,363.0,31.58,C1=CC=C(C=C1)C(=O)Cl
+3-hexanone O-propyloxime,298.0,24.5,CCCC(=NOCCC)CC
+3-(diethylamino)-propionitrile,293.0,30.18,CCN(CC)CCC#N
+3-methyl-3-octanol,298.0,26.05,CCCCCC(C)(CC)O
+"2,3-dimethylbutane",323.0,14.38,CC(C)C(C)C
+methyl p-toluenesulfonate,313.0,41.26,CC1=CC=C(C=C1)S(=O)(=O)OC
+ethyl butylxanthate,318.0,30.48,CCOC(=S)SCCCC
+diethylamine,288.0,21.0,CCNCC
+"ethyl trans-hexahydro-2,2-indandiacetate",358.0,27.89,CCOC(=O)C1C2CCCC1C2(CC(=O)O)
+propyl nitrate,288.0,27.81,CCCO[N+](=O)[O-]
+"cis-1,2-dimethylcyclohexane",283.0,26.79,CC1CCCCC1C
+p-xylene,313.0,26.39,CC1=CC=C(C=C1)C
+pentyl crotonate,353.0,22.57,CCCCCOC(=O)/C=C/C
+"1,3-dichloropropane",333.0,29.0,C(CCl)CCl
+cis-decahydronaphthalene,323.0,28.63,C1CCC2CCCCC2C1
+3-methyl-1-butanethiol,343.0,20.6,CC(C)CCS
+bis(2-methoxyethyl)phosphonate,293.0,37.87,COCCOP(=O)OCCOC
+5-propyl-5-decanol,308.0,25.45,CCCCCC(CCC)(CCCC)O
+quinoline,373.0,34.62,C1=CC=C2C(=C1)C=CC=N2
+butyl trichloroacetate,333.0,26.35,CCCCOC(=O)C(Cl)(Cl)Cl
+diheptyl oxalate,293.0,31.29,CCCCCCCOC(=O)C(=O)OCCCCCCC
+"2-Butyne-1,4-diol, divalerate",333.0,28.79,CCCCC(=O)OCC#CCOC(=O)CCCC
+dimethyl pentylmalonate,363.0,23.87,CCCCCC(C(=O)OC)C(=O)OC
+dibutyl adipate,313.0,29.58,CCCCOC(=O)CCCCC(=O)OCCCC
+methyl decanoate,343.0,23.95,CCCCCCCCCC(=O)OC
+"1,1-dipentylhydrazine",323.0,24.11,CCCCCN(CCCCC)N
+tridecane,343.0,21.63,CCCCCCCCCCCCC
+propyl mesaconate,313.0,29.02,CCCC(=O)C=C(C)C(=O)O
+ethyl benzoate,363.0,27.63,CCOC(=O)C1=CC=CC=C1
+trichloronitromethane,283.0,33.66,C([N+](=O)[O-])(Cl)(Cl)Cl
+dipropyl sebacate,343.0,27.72,CCCOC(=O)CCCCCCCCC(=O)OCCC
+ethyl alpha-campholanate,373.0,21.13,CCOC(=O)CC1CCC(C1(C)C)C
+glycerol 1-palmitate,373.0,20.78,CCCCCCCCCCCCCCCC(=O)OCC(CO)O
+dipropyl ethylmalonate,353.0,23.31,CCCOC(=O)C(CC)C(=O)OCCC
+ethyl benzoate,323.0,31.86,CCOC(=O)C1=CC=CC=C1
+3-butenenitrile,288.0,29.77,C=CCC#N
+3-methyl-3-pentanol,388.0,15.27,CCC(C)(CC)O
+"p-menttha-6,8-dien-2-one",303.0,33.78,CC1=CCC(CC1=O)C(=C)C
+dimethoxymethane,288.0,21.79,COCOC
+octamethylene nitrate,273.0,40.6,C1CCCC(CCC1)O[N+](=O)[O-]
+3-(butylamino)-propionitrile,288.0,31.21,CCCCNCCC#N
+p-chlorotoluene,293.0,32.77,CC1=CC=C(C=C1)Cl
+propyl hydrocinnamate,293.0,34.37,CCCOC(=O)CCC1=CC=CC=C1
+"2,2-dimethylhexane",323.0,16.96,CCCCC(C)(C)C
+ethyl ethanesulfonate,333.0,31.98,CCOS(=O)(=O)CC
+phenetole,313.0,30.76,CCOC1=CC=CC=C1
+4-methyl-2-pentanol,368.0,16.87,CC(C)CC(C)O
+bis(2-propoxyethyl)phosphonate,333.0,28.3,C(CCOC(C)C)OCP(=O)(OCCCC)OCCCC
+"dipropyl 1,1-cyclobutanedicarboxylate",333.0,26.82,CCCOC(=O)C1(CCC1)C(=O)OCCC
+5-chlorodecane,343.0,23.71,CCCCCC(CCCC)Cl
+1-pentyl sulfite ,343.0,24.73,CCCCCOS(=O)OCCCCC
+pentyl undecanoate,308.0,27.37,CCCCCCCCCCC(=O)OCCCCC
+"1,2,3,4-tetrahydro-1-naphthol",313.0,40.2,C1CC(C2=CC=CC=C2C1)O
+hexyl nitrite,328.0,20.34,CCCCCCON=O
+hexacosane,353.0,25.59,CCCCCCCCCCCCCCCCCCCCCCCCCC
+o-diethylbenzene,293.0,30.29,CCC1=CC=CC=C1CC
+DL-4-Phenyl-2-butanol,283.0,36.64,CC(CCC1=CC=CC=C1)O
+p-xylene,363.0,21.02,CC1=CC=C(C=C1)C
+Butane,233.0,19.69,CCCC
+diethylene glycol,333.0,41.65,C(COCCO)O
+"3,8-dichloro-3,8-diethyldecane",308.0,31.22,CCC(CC)(CCCCC(CC)(CC)Cl)Cl
+lactamide,358.0,43.73,CC(C(=O)N)O
+pentyl fumarate,293.0,30.69,CCCCCOC(=O)C=CC(=O)O
+"3,12-dichloro-3,12-diethyltetradecane",308.0,32.01,CCC(CC)(CCCCCCCCC(CC)(CC)Cl)Cl
+pentachloroethane,328.0,30.61,C(C(Cl)(Cl)Cl)(Cl)Cl
+"ethyl 1,1-cyclobutanedicarboxylate",373.0,23.13,CCOC(=O)C1(CCC1)C(=O)OCC
+"2,3,3-trimethylhexane",298.0,21.95,CCCC(C)(C)C(C)C
+"3,6-diethyl-3,6-octanediol",348.0,26.68,CCC(CC)(CCC(CC)(CC)O)O
+cyclopentyl Acetate,303.0,29.48,CC(=O)OC1CCCC1
+6-undecanone,318.0,25.2,CCCCCC(=O)CCCCC
+tert-butyl acetate,303.0,21.38,CC(=O)OC(C)(C)C
+hexyl nitrite,308.0,22.35,CCCCCCON=O
+DL-manelonitrile,313.0,41.99,C1=CC=C(C=C1)C(C#N)O
+Lactonitrile,353.0,30.62,CC(C#N)O
+"1,1,2-trichloroethane",368.0,24.57,C(C(Cl)Cl)Cl
+2-dodecanol,303.0,28.24,CCCCCCCCCCC(C)O
+m-dichlorobenzene,293.0,36.01,C1=CC(=CC(=C1)Cl)Cl
+isobutylbenzene,303.0,26.51,CC(C)CC1=CC=CC=C1
+Butyl thiosulfite,299.0,28.72,CCCCOS(=S)OCCCC
+ethyl 3-methoxypropionate,313.0,27.22,CCOC(=O)CCOC
+"4,13-dipropyl-4,13-hexadecanediol",353.0,26.92,CCCC(CCC)(CCCCCCCCC(CCC)(CCC)O)O
+3-(butylamino)-propionitrile,353.0,25.86,CCCCNCCC#N
+methyl benzoate,353.0,30.73,COC(=O)C1=CC=CC=C1
+pyridazine,363.0,41.23,C1=CC=NN=C1
+isohexylamine,288.0,23.77,CC(C)CCCN
+2-dodecanol,323.0,26.57,CCCCCCCCCCC(C)O
+propyl 3-heptyloxypropionate,313.0,26.19,CCCCCCCOCCC(=O)OCCC
+"2,5-dimethylhexane",313.0,18.03,CC(C)CCC(C)C
+dimethyl azelate,333.0,31.06,COC(=O)CCCCCCCC(=O)OC
+diethyl adipate,373.0,24.0,CCOC(=O)CCCCC(=O)OCC
+3-bromopropene,288.0,27.56,C=CCBr
+pentyl cyclobutane,293.0,29.34,CCCCCC1CCC1
+dimethyl methylmalonate,303.0,32.31,CC(C(=O)OC)C(=O)OC
+perfluoro-4-isopropyl-1-methylcyclohexane,298.0,17.5,C12(C(C(C(C(C1(F)F)(F)F)(F)F)(F)F)(C(C(C(C2(F)F)(F)F)(F)F)(F)F)F)F
+p-methylanisole,343.0,28.7,CC1=CC=C(C=C1)OC
+anisole,303.0,34.5,COC1=CC=CC=C1
+4-heptanone O-propyloxime,293.0,24.96,CCCC(=NOCCC)CCC
+2-iodopropane,353.0,20.49,CC(C)I
+2-hexylnaphthalene,333.0,30.72,CCCCCCC1=CC2=CC=CC=C2C=C1
+"1,5-hexadiene",313.0,16.82,C=CCCC=C
+heptyl 3-methoxypropionate,358.0,23.59,CCCCCCCOC(=O)CCOC
+methyl sulfoxide,303.0,42.41,CS(=O)C
+"2,2,4-trimethylhexane",298.0,20.09,CCC(C)CC(C)(C)C
+glycerol trilaurate,403.0,25.53,CCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCCCCCC)OC(=O)CCCCCCCCCCC
+1-methylnaphthalene,293.0,38.09,CC1=CC=CC2=CC=CC=C12
+isobutylbenzene,343.0,22.66,CC(C)CC1=CC=CC=C1
+"2,6-dibenzyl-m-cresol",313.0,38.61,CC1=C(CC2=CC=CC=C2)C(=C(C=C1)CC3=CC=CC=C3)O
+butyl 2-naphthaleneacetate,313.0,35.97,CCCCOC(=O)Cc1cccc2ccccc12
+1-octene,363.0,15.06,CCCCCCC=C
+hexyl thienyl ketone,333.0,31.03,CCCCCCC(=O)C1=CC=CS1
+(2-iodoethyl)-benzene,283.0,41.77,C1=CC=C(C=C1)CCI
+butyl 3-butynoate,343.0,24.39,CCCCOC(=O)CC#C
+ethyl benzoate,288.0,35.57,CCOC(=O)C1=CC=CC=C1
+acetanilide,413.0,33.44,CC(=O)NC1=CC=CC=C1
+bis(2-butoxyethyl)phosphonate,333.0,28.83,CCCCOCCOP(=O)OCCOCCCC
+diethyl suberate,333.0,28.71,CCOC(=O)CCCCCCC(=O)OCC
+acetone ketazine,333.0,22.32,CC(=NN=C(C)C)C
+methyl benzoate,303.0,36.59,COC(=O)C1=CC=CC=C1
+hexyl 2-naphthaleneacetate,333.0,33.05,O=C(OCCCCCC)Cc1cccc2ccccc12
+hexyl 3-heptyloxypropionate,313.0,27.13,CCCCCCCOCCC(=O)OCCCCCC
+benzoyl chloride,433.0,24.0,C1=CC=C(C=C1)C(=O)Cl
+isopentyl formate,303.0,23.87,CC(C)CCOC=O
+butyl cyclobutane,293.0,29.35,CCCCC1CCC1
+propyl hydrocinnamate,303.0,33.35,CCCOC(=O)CCC1=CC=CC=C1
+DL-1-Phenyl-2-butanol,343.0,29.38,CCC(CC1=CC=CC=C1)O
+2-hydroxyacetophenone,373.0,32.62,C1=CC=C(C=C1)C(=O)CO
+2-chloro-2-methylhexane,348.0,18.77,CCCCC(C)(C)Cl
+ethyl trichloroacetate,303.0,29.75,CCOC(=O)C(Cl)(Cl)Cl
+2-methoxyazobenzene,343.0,40.02,c1ccc(c(c1)N=Nc2ccccc2OC)OC
+1-nitropentane,333.0,23.62,CCCCC[N+](=O)[O-]
+trans-decahydronaphthalene,313.0,27.81,C1CCC2CCCCC2C1
+diisopentyl succinate,373.0,23.09,CC(C)CCOC(=O)CCC(=O)OCCC(C)C
+1-eicosene,313.0,27.43,CCCCCCCCCCCCCCCCCCC=C
+"2,3,3,4-tetramethylpentane",333.0,19.85,CC(C)C(C)(C)C(C)C
+ethyl pyrotartate,333.0,25.89,COC(=O)CC(C)C(=O)OCC
+4-heptanone O-ethyloxime,293.0,24.76,CCCC(=NOCC)CCC
+2-methylcyclohexanone,343.0,26.87,CC1CCCCC1=O
+"N,N-dibutylaniline",313.0,30.43,CCCCN(CCCC)C1=CC=CC=C1
+Propyl propioate,313.0,22.62,CCC(=O)OCCC
+ethyl isobutyrate,323.0,20.1,CCOC(=O)C(C)C
+isobutyl ricinoleate,353.0,26.91,CCCCCCC(CC=CCCCCCCCC(=O)OCC(C)C)O
+3-methylcyclopentanol,303.0,27.54,CC1CCC(C1)O
+"2,3,3-trimethylpentane",303.0,20.66,CCC(C)(C)C(C)C
+Methyl butyrate ,353.0,18.32,CCCC(=O)OC
+p-chloroaniline,383.0,36.64,C1=CC(=CC=C1N)Cl
+"ethyl 1,1-cyclopentanediacetate",328.0,29.43,CCOC(=O)CC1CCCC1C(=O)OCC
+glycerol 1-palmitate,413.0,18.11,CCCCCCCCCCCCCCCC(=O)OCC(CO)O
+cyclohexyl formate,363.0,24.43,C1CCC(CC1)OC=O
+dimethyl ethylmalonate,323.0,28.97,CCC(C(=O)OC)C(=O)OC
+bis(2-heptoxyethyl)phosphonate,358.0,26.29,CCCCCCCOCCOP(=O)OCCOCCCCCCC
+suberonitrile,333.0,39.78,C(CCCC#N)CCC#N
+biphenyl,363.0,33.14,C1=CC=C(C=C1)C2=CC=CC=C2
+"3,5-xylenol",373.0,26.02,CC1=CC(=CC(=C1)O)C
+propyl propylxanthate,348.0,27.51,CCCOC(=S)SCCC
+ethyl cinnamate,293.0,37.9,CCOC(=O)C=CC1=CC=CC=C1
+5-methyl-5-undecanol,308.0,25.32,CCCCCCC(C)(CCCC)O
+tetrahydrothiophene,313.0,33.07,C1CCSC1
+3-methylheptane,373.0,13.55,CCCCC(C)CC
+2-ethoxythiophene,358.0,27.08,CCOC1=CC=CS1
+dipropyl acetylenedicarboxylate,353.0,26.44,CCCOC(=O)C#CC(=O)OCCC
+ethyl 3-propoxypropionate,333.0,23.52,CCCOCCC(=O)OCC
+propyl 2-naphthaleneacetate,313.0,36.89,CCCCOC(=O)Cc1cccc2ccccc12
+dipropyl pentylmalonate,293.0,28.69,CCCC(C)C(C(=O)OCCC)C(=O)OCCC
+1-octadecene,333.0,24.72,CCCCCCCCCCCCCCCCC=C
+Propyl Cyanoacetate,288.0,34.28,CCCOC(=O)CC#N
+N-nitrosodipentylamine,323.0,27.74,CCCCCN(CCCCC)N=O
+levo-4-Phenyl-2-butanol,363.0,29.16,CC(CCC1=CC=CC=C1)O
+cyclohexyl acetate,313.0,29.05,CC(=O)OC1CCCCC1
+heptyl orthophosphate,333.0,25.29,O=P(OCCCCCCC)(OCCCCCCC)OCCCCCCC
+"2,4-dimethylpentane",313.0,16.2,CC(C)CC(C)C
+cis-2-pentene,298.0,16.8,CCC=CC
+perfluorohexane,313.0,10.04,C(C(C(C(F)(F)F)(F)F)(F)F)(C(C(F)(F)F)(F)F)(F)F
+hexyl naphthoate,358.0,31.18,CCCCCCOC(=O)c1cccc2ccccc12
+"2,4-dimethylpentane",293.0,18.15,CC(C)CC(C)C
+dihexyl carbonate,363.0,22.1,CCCCCCOC(=O)OCCCCCC
+heptyl 1-naphthaleneacetate,358.0,30.03,CCCCCCCOC(=O)CC1=CC=CC2=CC=CC=C21
+ethyl hexyl ether,323.0,19.82,CCCCCCOCC
+5-methyl-5-octanol,328.0,23.24,CCCCC(C)(CCC)O
+Diisopropyl phosphorochloridate,293.0,28.3,CC(C)OP(=O)(OC(C)C)Cl
+"1,1-di-p-tolyethane",303.0,34.5,CC1=CC=C(C=C1)CCC2=CC=C(C=C2)CÊ
+"methyl 1,1-cyclobutanedicarboxylate",343.0,29.5,C1(CCC1)C(=O)OC
+diethyl benzylmalonate,363.0,29.45,CCOC(=O)C(CC1=CC=CC=C1)C(=O)OCC
+3-ethylpentane,263.0,23.55,CCC(CC)CC
+2-chloro-2-methylpentane,273.0,24.98,CCCC(C)(C)Cl
+3-methylcyclopentadecanone,313.0,32.84,CC1CCCCCCCCCCCCC(=O)C1
+4-chloro-4-methylheptane,298.0,24.75,CCCC(C)(CCC)Cl
+1-phenyl-2-butanone,303.0,36.87,CCC(=O)CC1=CC=CC=C1
+"2,2,3-trimethylpentane",298.0,20.22,CCC(C)C(C)(C)C
+o-diethylbenzene,343.0,25.15,CCC1=CC=CC=C1CC
+3-chloro-3-methylnonane,308.0,25.42,CCCCCCC(C)(CC)Cl
+ethyl chloroformate,343.0,21.3,CCOC(=O)Cl
+methyl 3-butoxypropionate,358.0,22.31,CCCCOCCC(=O)OC
+methyl dipropylmalonate,333.0,25.81,CCCC(C(=O)OC)(C(=O)OCC)
+glycerol tridecanoate,373.0,24.36,CCCCCCCCCC(=O)OCC(COC(=O)CCCCCCCCC)OC(=O)CCCCCCCCC
+pentyl fumarate,313.0,28.99,CCCCCOC(=O)C=CC(=O)O
+propanol,303.0,22.93,CCCO
+O-nitrotoluene,433.0,25.23,CC1=CC=CC=C1[N+](=O)[O-]
+decanenitrile,293.0,29.36,CCCCCCCCCC#N
+Methyl phosphorodichloridate,293.0,34.9,COP(=O)(Cl)Cl
+2-methyl-2-heptanol,328.0,21.91,CCCCCC(C)(C)O
+propyl pyrotartate,293.0,29.55,CCCOC(=O)CC(C)C(=O)O
+dipropyl adipate,303.0,30.84,CCCOC(=O)CCCCC(=O)OCCC
+4-methylheptane,293.0,21.12,CCCC(C)CCC
+o-anisaldehyde,353.0,36.5,COC1=CC=CC=C1C=O
+pentyl crotonate,333.0,24.47,CCCCCOC(=O)/C=C/C
+fluoronitromethane,288.0,25.76,C([N+](=O)[O-])F
+m-dinitrobenzene,453.0,33.96,C1=CC(=CC(=C1)[N+](=O)[O-])[N+](=O)[O-]
+m-toluidine,303.0,37.39,CC1=CC(=CC=C1)N
+methyl sulfoxide,308.0,41.73,CS(=O)C
+dipropyl sebacate,283.0,33.32,CCCOC(=O)CCCCCCCCC(=O)OCCC
+"1,7-dichloroheptane",333.0,31.67,C(CCCCl)CCCCl
+"N,N-diethylaniline",313.0,32.43,CCN(CC)C1=CC=CC=C1
+butyl butoxyacetate,313.0,25.48,CCCCOCC(=O)OCCCC
+propylene nitrate,288.0,46.4,CC(CO[N+](=O)[O-])O[N+](=O)[O-]
+trans-octahydro-2(III)-nathalenone,313.0,34.25,C1CCC2CC(=O)CCC2C1
+1-pentyl phenyl sulfide,293.0,34.16,CCCCCSC1=CC=CC=C1
+"1,1,2,2-tetrachloroethane",358.0,27.97,C(C(Cl)Cl)(Cl)Cl
+butyl ethyl sulfide,293.0,26.47,CCCCSCC
+hexyl sulfide,303.0,27.57,CCCCCCSCCCCCC
+"1,1-diethoxyethane",303.0,20.37,CCOC(C)OCC
+heptenal oxime,323.0,25.78,CCCCCCC=NO
+Methyl disulfide,313.0,31.38,CSSC
+3-methylhexane,253.0,23.67,CCCC(C)CC
+3-methylcyclopentanone,283.0,30.69,CC1CCC(=O)C1
+1-hexadecene,323.0,25.16,CCCCCCCCCCCCCCC=C
+2-nitropropane ,313.0,27.54,CC(C)[N+](=O)[O-]
+"3,11-dichloro-3,11-diethyltridecane",328.0,29.99,CCC(CC)(CCCCCCCC(CC)(CC)Cl)Cl
+"4,4'-azoxydiphenetole ",442.8,28.8,CCOC1=CC=C(C=C1)N=[N+](C2=CC=C(C=C2)OCC)[O-]
+diethyl ether,298.0,16.65,CCOCC
+methyl mesaconate,363.0,26.99,COC(=O)C=C(/C)C(=O)O
+4-nonanone,303.0,25.8,CCCCCC(=O)CCC
+N-ethylacetanilide,373.0,29.72,CCN(C1=CC=CC=C1)C(=O)C
+hexadecane,353.0,22.35,CCCCCCCCCCCCCCCC
+2-methylpropene,283.0,11.57,CC(=C)C
+dodecane,283.0,26.24,CCCCCCCCCCCC
+"2,4-xylenol",318.0,30.66,CC1=CC(=C(C=C1)O)C
+cymene,373.0,20.06,CC1=CC=C(C=C1)C(C)C
+butyl ethylxanthate,338.0,28.58,CCCCOC(=S)SCC
+2-nitrobutane,353.0,30.26,CCC(C)[N+](=O)[O-]
+"2,3-dimethyl-2-butanol",388.0,14.81,CC(C)C(C)(C)O
+propyl phenylacetate,323.0,31.25,CCCOC(=O)CC1=CC=CC=C1
+diheptyl ethyl phosphonate,313.0,27.08,CCCCCCCOP(CC)OCCCCCCC
+heptyl 3-ethoxypropionate,333.0,24.81,CCCCCCCOC(=O)CCOCC
+2-thiopheneethanol,333.0,35.43,C1=CSC(=C1)CCO
+"2,3,3-trimethylpentane",373.0,14.3,CCC(C)(C)C(C)C
+cyclopropanecarboxylic acid,293.0,34.48,C1CC1C(=O)O
+Ethylene,123.0,25.08,C=C
+butyl isothiocyanate,353.0,24.41,CCCCN=C=S
+diethyl ethylmalonate,373.0,21.37,CCC(C(=O)OCC)C(=O)OCC
+"2,4-xylenol",328.0,29.79,CC1=CC(=C(C=C1)O)C
+adiponitrile,313.0,43.99,C(CCC#N)CC#N
+phenyl propyl sulfide,353.0,29.09,CCCSC1=CC=CC=C1
+6-dodecanol,303.0,26.29,CCCCCCC(CCCCC)O
+diisopentyl sebacate,283.0,31.91,CC(C)CCOC(=O)CCCCCCCCC(=O)OCCC(C)C
+cis-decahydronaphthalene,253.0,36.83,C1CCC2CCCCC2C1
+"ethyl trans-hexahydro-2,2-indandiacetate",338.0,29.74,CCOC(=O)C1C2CCCC1C2(CC(=O)O)
+iodoacetic acid,358.0,38.63,C(C(=O)O)I
+dipentyl ether,333.0,21.11,CCCCCOCCCCC
+4-chloro-4-methylnonane,298.0,26.52,CCCCCC(C)(CCC)Cl
+tert-butylbenzene,293.0,28.13,CC(C)(C)C1=CC=CC=C1
+isobutyl valerate,333.0,20.07,CCCCC(=O)OCC(C)C
+methyl pentyl ether,303.0,20.87,CCCCCOC
+butyl disulfide,363.0,24.01,CCCCSSCCCC
+propyl 3-butynoate,288.0,30.43,C#CCC(=O)OCCC
+"glycerol 1,2-diacetate 3-oleate",373.0,17.62,CC(=O)OCC(COC(C)=O)COC(=O)CCCCCCCCCCCCC(C)C
+hexyl methyl ether,288.0,23.71,CCCCCCOC
+adiponitrile,293.0,45.93,C(CCC#N)CC#N
+1-bromoundecane,333.0,26.77,CCCCCCCCCCCBr
+benzenethiol,303.0,37.8,C1=CC=C(C=C1)S
+3-(ethylamino)-propionitrile,313.0,30.93,CCNCCC#N
+tributylamine,323.0,22.31,CCCCN(CCCC)CCCC
+o-bromotoluene,303.0,33.63,CC1=CC=CC=C1Br
+o-toluidine,313.0,38.49,CC1=CC=CC=C1N
+ethyl thiophene-2-carboxylate,313.0,34.63,CCOC(=O)C1=CC=CS1
+dimethyl methylmalonate,343.0,27.5,CC(C(=O)OC)C(=O)OC
+Propyl Cyanoacetate,323.0,31.12,CCCOC(=O)CC#N
+o-chloroaniline,373.0,33.79,C1=CC=C(C(=C1)N)Cl
+butyl sulfide,313.0,25.38,CCCCSCCCC
+isopropyl sulfide,363.0,16.36,CC(C)SC(C)C
+isobutyric acid,333.0,21.36,CC(C)C(=O)O
+cyclohexyl methyl ether,303.0,27.33,COC1CCCCC1
+sec-butylamine,313.0,19.52,CCC(C)N
+Butyronitrile,363.0,20.18,CCCC#N
+"1,1,2,2-tetrabromoethane",288.0,50.18,C(C(Br)Br)(Br)Br
+butyl fumarate,288.0,31.15,CCCCOC(=O)C=CC(=O)OCCCC
+trichloroacetic acid,393.0,24.7,C(=O)(C(Cl)(Cl)Cl)O
+1-methylcyclohexene,353.0,19.95,CC1=CCCCC1
+2-chloro-2-methylpentane,328.0,19.32,CCCC(C)(C)Cl
+"ethyl trans-decahydro-2,2-naphthalenediacetate",348.0,29.21,CC(C1CCC2CCCCC2C1)C(=O)OCC
+"N,N-diisobutylaniline",293.0,30.75,CC(C)CN(CC(C)C)C1=CC=CC=C1
+2-butylnaphthalene,293.0,35.32,CCCCC1=CC2=CC=CC=C2C=C1
+cyclohexyl methyl ether,353.0,21.6,COC1CCCCC1
+2-methyl-2-octanol,328.0,22.89,CCCCCCC(C)(C)O
+"methyl 1,1-cyclohexanedicarboxylate",313.0,33.34,COC(=O)C1CCCCC1C(=O)OC
+2-cyclopentylcyclopentanol,343.0,31.54,C1CCC(C1)C2CCCC2O
+propylnitrile,293.0,27.32,CCC#N
+sec-butyl acetate,363.0,16.23,CCC(C)OC(=O)C
+isohexylamine,293.0,23.39,CC(C)CCCN
+1-chloro-octane,283.0,28.68,CCCCCCCCCl
+isovaleronitrile,323.0,23.44,CC(C)CC#N
+1-ethylnaphthalene,293.0,38.47,CCC1=CC=CC2=CC=CC=C21
+bis(2-ethoxyethyl)phosphonate,333.0,29.69,CCOCCOP(=O)OCCOCC
+p-anisaldehyde,373.0,34.22,COC1=CC=C(C=C1)C=O
+"1,1-dipropoxyethane",293.0,23.09,CCCOC(C)OCCC
+Ethyl salicylate,393.0,27.91,CCOC(=O)C1=CC=CC=C1O
+dimethyl malonate,343.0,31.26,COC(=O)CC(=O)OC
+"N,N-diisobutylaniline",353.0,25.58,CC(C)CN(CC(C)C)C1=CC=CC=C1
+3-ethylhexane,363.0,14.76,CCCC(CC)CC
+2-methoxythiophene,313.0,34.16,COC1=CC=CS1
+pentyl 3-pentyloxypropionate,313.0,26.1,CCCCCOCCC(=O)OCCCCC
+3-chloro-3-methylpentane,328.0,20.21,CCC(C)(CC)Cl
+"3,4-dimethylhexane",343.0,16.96,CCC(C)C(C)CC
+dicyclohexylamine,303.0,32.77,C1CCC(CC1)NC2CCCCC2
+butyl isothiocyanate,283.0,31.43,CCCCN=C=S
+1-fluoroheptane,313.0,20.77,CCCCCCCF
+isopentylamine,323.0,20.8,CC(C)CCN
+Methyl Acetate,323.0,21.5,CC(=O)OC
+propyl cyclopropane,303.0,27.89,CCCC1CC1
+"4,5-dimethylisoxazole",283.0,33.91,CC1=C(ON=C1)C
+cis-decahydronaphthalene,333.0,27.67,C1CCC2CCCCC2C1
+"p-menttha-6,8-dien-2-one",373.0,27.34,CC1=CCC(CC1=O)C(=C)C
+2-pyridinemethanol,333.0,42.81,C1=CC=NC(=C1)CO
+ethyl sulfite,313.0,27.42,CCOS(=O)OCC
+tert-butyl alcohol,318.0,18.16,CC(C)(C)O
+"alpha,alpha-dichlorotoluene",423.0,25.73,C1=CC=C(C=C1)C(Cl)Cl
+5-chloro-5-methylundecane,328.0,24.36,CCCCCCC(C)(CCCC)Cl
+methyl octanoate,343.0,22.92,CCCCCCCC(=O)OC
+methyl pentyl ether,313.0,19.83,CCCCCOC
+ethyl hexanoate,303.0,24.83,CCCCCC(=O)OCC
+methyl sulfoxide,293.0,43.54,CS(=O)C
+methyl 3-methyl-3-propylglutarate,298.0,30.74,COC(=O)C(C)(CC)CC(=O)OC
+propyl propylxanthate,318.0,30.43,CCCOC(=S)SCCC
+myristic acid,353.0,26.5,CCCCCCCCCCCCCC(=O)O
+acetonitrile,293.0,29.29,CC#N
+ditolymethane,373.0,29.53,Cc1ccc(C(c2ccc(C)cc2))cc1
+3-ethyl-3-methylhexane,298.0,22.77,CCCC(C)(CC)CC
+Ethylbenzene,373.0,20.54,CCC1=CC=CC=C1
+Methyl Sulfate,288.0,39.52,COS(=O)(=O)O
+azelaonitrile,358.0,36.17,C(CCCC#N)CCCC#N
+"Ethyl 2-cyano-3,3-dipropylacrylate",288.0,32.91,CCCC(=C(C#N)C(=O)OCC)CCC
+glutaronitrile,358.0,41.33,C(CC#N)CC#N
+1-iodo-3-methylbutane,343.0,23.97,CC(C)CCI
+1-octene,283.0,22.72,CCCCCCC=C
+ethyl 1-cyano-1-cyclobutanecarboxylate,343.0,29.44,CC1(C=C1C(=O)OCC)C(=O)OCC
+isobutyl propionate,293.0,26.64,CCC(=O)OCC(C)C
+2-butanone oxime,353.0,23.71,CCC(=NO)C
+"l-p-mentha-1,8-diene",303.0,26.26,C1=CC(=C(C)C1)C=C
+4-sec-butyl-pyridine,333.0,30.8,CCC(C)C1=CC=NC=C1
+Benzene,283.0,30.21,C1=CC=CC=C1
+butyl nitrite,318.0,28.53,CCCCON=O
+2-methoxyazobenzene,333.0,41.06,c1ccc(c(c1)N=Nc2ccccc2OC)OC
+perfluorohexane,293.0,11.91,C(C(C(C(F)(F)F)(F)F)(F)F)(C(C(F)(F)F)(F)F)(F)F
+dimethyl methylmalonate,373.0,23.9,CC(C(=O)OC)C(=O)OC
+ethyl phenylacetate,333.0,30.97,CCOC(=O)CC1=CC=CC=C1
+2-methylpentane,283.0,18.37,CCCC(C)C
+alpha-(o-chlorophenyl)-p-cresol,293.0,43.63,C1=CC=C(C(=C1)CC2=CC=C(C=C2)O)Cl
+1-pentene,243.0,21.5,CCCC=C
+ethyl chloroacetate,333.0,27.12,CCOC(=O)CCl
+heptadecane,383.0,20.71,CCCCCCCCCCCCCCCCC
+propanol,293.0,23.71,CCCO
+glycerol trioleate,413.0,26.24,CCCCCCCCC=CCCCCCCCC(=O)OCC(COC(=O)CCCCCCCC=CCCCCCCCC)OC(=O)CCCCCCCC=CCCCCCCCC
+phenyl ether,313.0,25.58,C1=CC=C(C=C1)OC2=CC=CC=C2
+Acetic anhydride,373.0,21.16,CC(=O)OC(=O)C
+"dimethyl 1,1-cyclobutanedicarboxylate",373.0,26.0,COC(=O)C1(CCC1)C(=O)OC
+3-chloro-3-ethylhexane,298.0,25.5,CCCC(CC)(CC)Cl
+2-hexanol,378.0,17.32,CCCCC(C)O
+"1,1,2,2-tetrabromoethane",328.0,44.32,C(C(Br)Br)(Br)Br
+diethyl malate,313.0,33.88,CCOC(=O)CC(C(=O)OCC)O
+ethyl methyl sulfide,278.0,26.99,CCSC
+ethyl methylcarbamate,333.0,33.41,CCOC(=O)NC
+butyl orthoformate,288.0,26.05,CCCCOC(OCCCC)OCCCC
+diisobutyl succinate,343.0,24.19,CC(C)COC(=O)CCC(=O)OCC(C)C
+"2,3-dimethyl-2-butanol",348.0,18.78,CC(C)C(C)(C)O
+tributyl phosphite,313.0,24.11,CCCCOP(OCCCC)OCCCC
+bis[2-(2-methoxyethoxy)-ethyl] ether,353.0,27.81,CC(C1CCC2CCCCC2C1)C(=O)OCC
+Cyclohexene,303.0,25.56,C1CCC=CC1
+ethyl allylmalonate,288.0,30.15,CCOC(=O)C(CC=C)C(=O)OCC
+cyclohexanol,353.0,27.6,C1CCC(CC1)O
+acetaldehyde,323.0,17.1,CC=O
+dibutyl oxalate,293.0,29.63,CCCCOC(=O)C(=O)OCCCC
+3-pentyl-pyridine,333.0,28.03,CCCCCC1=CN=CC=C1
+3-methylbutyl acetate,283.0,25.76,CC(C)CCOC(=O)C
+trans-hexahydro-2-methyleneindan,333.0,25.18,C=C1CC2CCCC2C1
+2-methyloctane,333.0,18.12,CCCCCCC(C)C
+p-methylanisole,363.0,26.56,CC1=CC=C(C=C1)OC
+dipropoxymethane,343.0,18.5,CCCOCOCCC
+6-benzyl-2-phenylphenol,303.0,43.24,C1=CC=C(C=C1)CC2=C(C(=CC=C2)C3=CC=CC=C3)O
+cyclohexyl methyl ether,343.0,22.7,COC1CCCCC1
+cycloheptanol,323.0,30.4,C1CCCC(CC1)O
+Ethyl 2-cyano-3-propylcrotonate,348.0,28.09,CCC/C(=C(/C#N)\C(=O)OCC)/C
+dimethyl acetylenedicarboxylate,333.0,33.06,COC(=O)C#CC(=O)OC
+"methyl 3-methyl-2-cyclopropene-1,2-dicarboxylate",333.0,33.29,COC(=O)C1C=C1C(=O)OC
+ethyl ethanesulfonate,293.0,36.04,CCOS(=O)(=O)CC
+isopropylcyclohexane,293.0,26.48,CC(C)C1CCCCC1
+9-cycloheptadecen-1-one,343.0,31.94,C1CCCC=CCCCCCCCC(=O)CCC1
+diphenylamine,358.0,36.72,C1=CC=C(C=C1)NC2=CC=CC=C2
+butyl butyrate,303.0,24.75,CCCCOC(=O)CCC
+heptyl 2-naphthoate,358.0,31.1,CCCCCCCOC(=O)c1ccc2ccccc2c1
+l-pinene,353.0,20.79,CC1=CC[C@H]2C[C@@H]1C2(C)CÊ
+Propylene,203.0,19.98,CC=C
+"1,2-dimethylnaphthalene",333.0,35.28,CC1=C(C2=CC=CC=C2C=C1)C
+1-eicosene,333.0,25.74,CCCCCCCCCCCCCCCCCCC=C
+"trans-1,2-dimethylcyclohexane",283.0,24.98,CC1CCCCC1C
+dipentyl chlorofumarate,333.0,26.59,CCCCCOC(=O)/C=C(/C(=O)OCCCCC)\Cl
+diisopropoxymethane,333.0,17.44,CC(C)OCOC(C)C
+cyclo-octanone,363.0,29.01,C1CCCC(=O)CCC1
+cyclohexanone,283.0,35.71,C1CCC(=O)CC1
+triisobutylamine,293.0,22.3,CC(C)CN(CC(C)C)CC(C)C
+Ethyl 2-cyano-3-ethylvalerate,323.0,28.2,CCC(CC)C(C#N)C(=O)OCC
+diethyl benzylmalonate,323.0,32.65,CCOC(=O)C(CC1=CC=CC=C1)C(=O)OCC
+1-octadecene,353.0,23.01,CCCCCCCCCCCCCCCCC=C
+m-dimethoxybenzene,393.0,26.7,COC1=CC(=CC=C1)OC
+2-thiopheneethanol,358.0,32.39,C1=CSC(=C1)CCO
+"2,2,4-trimethylpentane",363.0,12.56,CC(C)CC(C)(C)C
+"3-methyl-4-(2,6,6-trimethyl-2-cyclohexen-1-yl)-3-buten-2-one",343.0,26.28,CC1=CCCC(C1C=C(C)C(=O)C)(C)C
+2-ethoxyethanol,363.0,22.52,CCOCCO
+butyl trichloroacetate,323.0,27.29,CCCCOC(=O)C(Cl)(Cl)Cl
+o-chlorophenol,403.0,27.9,C1=CC=C(C(=C1)O)Cl
+"2,2-di-p-tolylbutane",303.0,33.6,CCC(C)(C1=CC=C(C=C1)C)C2=CC=C(C=C2)C
+p-chlorotoluene,413.0,19.78,CC1=CC=C(C=C1)Cl
+alpha-campholenic acid,373.0,28.23,CC1=CCC(C1(C)C)CC(=O)O
+dipentyl ether,343.0,20.18,CCCCCOCCCCC
+1-octanethiol,343.0,23.69,CCCCCCCCS
+ethyl carbanilate,353.0,34.18,CCOC(=O)NC1=CC=CC=C1
+tert-butylbenzene,303.0,27.14,CC(C)(C)C1=CC=CC=C1
+cycloheptanone,343.0,29.4,C1CCCC(=O)CC1
+isobutanol,363.0,17.32,CC(C)CO
+1-octadecene,373.0,21.3,CCCCCCCCCCCCCCCCC=C
+dipentyl ether,288.0,25.27,CCCCCOCCCCC
+2-butanone oxime,293.0,29.85,CCC(=NO)C
+Butyl Formate,283.0,26.05,CCCCOC=O
+perfluorododecane,298.0,10.6,C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+ethyl cinnamate,303.0,36.85,CCOC(=O)C=CC1=CC=CC=C1
+isobutyl acetate,323.0,20.52,CC(C)COC(=O)C
+levo-2-pentyl-2-bromobutyrate,293.0,28.35,CCCC(C)OC(=O)CCCBr
+1-iodohexadecane,363.0,26.57,CCCCCCCCCCCCCCCCI
+dibutyl maleate,343.0,26.4,CCCCOC(=O)C=CC(=O)OCCCC
+ethyl 2-ethylacetoacetate,333.0,26.02,CCC(C(=O)C)C(=O)OCC
+dimethyl adipate,373.0,26.88,COC(=O)CCCCC(=O)OC
+methyl isonicotinate,293.0,40.83,COC(=O)C1=CC=NC=C1
+4-ethyl-3-methyl-pyridine,293.0,36.02,CCC1=C(C=NC=C1)C
+isopropylcyclohexane,323.0,23.5,CC(C)C1CCCCC1
+"1,7-dibromoheptane",293.0,40.28,C(CCCBr)CCCBr
+veratrole,353.0,29.3,COC1=CC=CC=C1OC
+diethyl suberate,373.0,24.81,CCOC(=O)CCCCCCC(=O)OCC
+dipropylamine,323.0,19.75,CCCNCCC
+4-methoxyazobenzene,373.0,35.94,COC1=CC=C(C=C1)N=NC2=CC=CC=C2
+1-bromoheptane,293.0,28.78,CCCCCCCBr
+butyl fumarate,353.0,25.36,CCCCOC(=O)C=CC(=O)OCCCC
+1-chlorohexane,323.0,23.13,CCCCCCCl
+propyl 2-naphthoate,313.0,36.96,CCCOC(=O)C1=CC2=CC=CC=C2C=C1
+ethyl pentyl carbonate,343.0,22.32,CCCCCOC(=O)OCC
+O-nitrotoluene,313.0,39.31,CC1=CC=CC=C1[N+](=O)[O-]
+methyl sulfoxide,333.0,38.94,CS(=O)C
+1-bromo-4-chloro-benzene,343.0,33.02,C1=CC(=CC=C1Cl)Br
+ditolymethane,313.0,34.7,Cc1ccc(C(c2ccc(C)cc2))cc1
+triisopentylamine,288.0,24.75,CC(C)CCN(CCC(C)C)CCC(C)C
+2-pentylthiophene,333.0,26.27,CCCCCC1=CC=CS1
+3-methylbutyl acetate,323.0,21.8,CC(C)CCOC(=O)C
+pentadecyl formate,318.0,28.56,CCCCCCCCCCCCCCCOC=O
+isobutyl butyrate,343.0,18.57,CCCC(=O)OCC(C)C
+diisopropyl succinate,293.0,28.24,CC(C)OC(=O)CCC(=O)OC(C)C
+3-chloro-3-methylheptane,273.0,24.11,CCCCC(C)(CC)Cl
+butyl cyclopropane,323.0,25.85,CCCCC1CC1
+2-methylcyclohexanone,303.0,30.98,CC1CCCCC1=O
+diisopentyl acetylenedicarboxylate,343.0,26.46,CC(C)CCOC(=O)C#CC(=O)OCCC(C)C
+2-nonanone,343.0,22.42,CCCCCCCC(=O)C
+diethyl carbonate,313.0,24.22,CCOC(=O)OCC
+hexyl 3-butoxypropionate,313.0,26.16,CCCCCCOC(=O)CCOCCCC
+propyl pyrotartate,343.0,24.94,CCCOC(=O)CC(C)C(=O)O
+3-methylbutyl acetate,303.0,23.78,CC(C)CCOC(=O)C
+perfluoropentane,298.0,9.42,C(C(C(F)(F)F)(F)F)(C(C(F)(F)F)(F)F)(F)F
+Chlorotrinitromethane,293.0,34.2,C([N+](=O)[O-])([N+](=O)[O-])([N+](=O)[O-])Cl
+Propylene,223.0,17.13,CC=C
+hexyl alcohol,338.0,22.6,CCCCCCO
+dimethyl acetylenedicarboxylate,288.0,38.52,COC(=O)C#CC(=O)OC
+2-methoxyethyl orthophosphate,293.0,36.61,CCOCCOP(=O)(O)O
+benzophenone,373.0,35.03,C1=CC=C(C=C1)C(=O)C2=CC=CC=C2
+propyl 3-butynoate,313.0,27.69,C#CCC(=O)OCCC
+tridecane,373.0,19.01,CCCCCCCCCCCCC
+3-hepyloxy-propionitrile,298.0,29.01,CCCCCCCOCCC#N
+butyl cyclopropane,353.0,22.8,CCCCC1CC1
+dimethyl ethylmalonate,333.0,27.83,CCC(C(=O)OC)C(=O)OC
+"3,5-dimethylisoxazole",323.0,29.27,CC1=CC(=NO1)C
+2-butoxyethanol,333.0,23.2,CCCCOCCO
+1-eicosene,303.0,28.27,CCCCCCCCCCCCCCCCCCC=C
+p-toluenesulfonyl chloride,393.0,31.57,CC1=CC=C(C=C1)S(=O)(=O)Cl
+dodecyl butyrate,338.0,25.45,CCCCCCCCCCCCOC(=O)CCC
+"1,1-dibutoxyethane",313.0,22.59,CCCCOC(C)OCCCC
+p-dibromobenzene,403.0,28.75,C1=CC(=CC=C1Br)Br
+"1,9-diiodononane",358.0,36.06,C(CCCCI)CCCCI
+ethane,143.0,22.82,CC
+isovaleronitrile,353.0,20.96,CC(C)CC#N
+"4-(2,6,6-trimethyl-2cyclohexen-1-yl)-2-butanol acetate",343.0,24.98,CC1=C(C(CC1)(C)C)C2CCC(C2)C(C)COC(C)=O
+p-dichlorobenzene,383.0,24.99,C1=CC(=CC=C1Cl)Cl
+heptyl thiophene-2-carboxylate,358.0,26.08,CCCCCCCOC(=O)C1=CC=CS1
+4-methyl-4-octanol,298.0,25.61,CCCCC(C)(CCC)O
+hexyl phenyl ether,333.0,27.73,CCCCCCOC1=CC=CC=C1
+ethyl hexyl ether,353.0,17.56,CCCCCCOCC
+glycerol triacetate,423.0,25.73,CC(=O)OCC(COC(=O)C)OC(=O)C
+glycerol trinitrate,308.0,46.93,C(C(CO[N+](=O)[O-])O[N+](=O)[O-])O[N+](=O)[O-]
+1-Nonyne,293.0,25.01,CCCCCCCC#C
+butyl orthophosphate,313.0,26.05,O=P(OCCCC)(OCCCC)OCCCCÊ
+diethyl glutarate,373.0,24.24,CCOC(=O)CCCC(=O)OCC
+"3,5-dimethylheptane",313.0,19.97,CCC(C)CC(C)CC
+m-nitrophenol,393.0,41.55,C1=CC(=CC(=C1)O)[N+](=O)[O-]
+propyl valerate,363.0,18.88,CCCCC(=O)OCCC
+"ethyl 2,2-dimethylacetoacetate",333.0,25.34,CCOC(=O)C(C)(C)C(=O)C
+2-methylcyclohexanone,283.0,33.03,CC1CCCCC1=O
+dipentyl succinate,313.0,28.67,CCCCCOC(=O)CCC(=O)OCCCCC
+2-hydroxyacetophenone,393.0,30.29,C1=CC=C(C=C1)C(=O)CO
+propyl 3-butenoate,313.0,24.22,CCCOC(=O)CC=C
+pentyl cyclobutane,333.0,25.5,CCCCCC1CCC1
+diisopropylamine,303.0,18.6,CC(C)NC(C)C
+p-fluorotoluene,293.0,28.22,CC1=CC=C(C=C1)F
+2-chloro-octane,303.0,25.4,CCCCCCC(C)Cl
+isopropanol,293.0,21.32,CC(C)O
+methyl isonicotinate,313.0,38.49,COC(=O)C1=CC=NC=C1
+n-propylaniline,343.0,30.05,CCCNC1=CC=CC=C1
+propyl disulfide,353.0,24.54,CCCSSCCC
+5-dodecanol,333.0,24.17,CCCCCCCC(CCCC)O
+ethyl 3-butynoate,288.0,31.0,CCOC(=O)CC#C
+isopropylamine,303.0,16.99,CC(C)N
+ethyl citraconate,313.0,30.13,C/C(=C\C(=O)OCC)/C(=O)OCC
+Ethyl Acetate,293.0,23.97,CCOC(=O)C
+trifluoroacetic acid,303.0,13.11,C(=O)(C(F)(F)F)O
+3-(pentylamino)-propionitrile,333.0,26.48,CCCCCNC(C)C#N
+carbon tetrachloride,288.0,27.65,C(Cl)(Cl)(Cl)Cl
+trichloronitromethane,373.0,21.73,C([N+](=O)[O-])(Cl)(Cl)Cl
+"methyl trans-hexahydro-2,2-indandiacetate",318.0,33.39,CC12CCCCC1CC(C(=O)OC)C2C(=O)O
+methyl thiocyanate,333.0,32.83,CSC#N
+trans-decahydronaphthalene,263.0,32.95,C1CCC2CCCCC2C1
+diethoxymethane,313.0,18.71,CCOCOCC
+1-heptene,343.0,14.35,CCCCCC=C
+3-hexanone O-propyloxime,313.0,23.01,CCCC(=NOCCC)CC
+butyl azodiformate,333.0,27.77,CC(C)(C)OC(=O)/N=N/C(=O)OC(C)(C)CÊ
+propyl isonicotinate,313.0,33.23,CCCOC(=O)C1=CC=NC=C1
+pentyl crotonate,343.0,23.52,CCCCCOC(=O)/C=C/C
+2-aminoethanol,328.0,44.97,C(CO)N
+pyrrole,303.0,36.51,C1=CNC=C1
+heptanoic,303.0,27.34,CCCCCCC(=O)O
+propyl picolinate,313.0,33.95,CCCOC(=O)C1=CC=CC=N1
+propyl 3-butoxypropionate,358.0,21.51,CCCCOCCC(=O)OCCC
+"1,4-diiodobutane",313.0,44.79,C(CCI)CI
+isopentylamine,343.0,18.8,CC(C)CCN
+methyl trichloroacetate,283.0,34.32,COC(=O)C(Cl)(Cl)Cl
+decamethylene nitrate,283.0,38.9,C1CCCCC(CCCC1)O[N+](=O)[O-]
+"2,3,5-trimethylhexane",293.0,21.27,CC(C)CC(C)C(C)C
+carbon disulfide,293.0,32.32,C(=S)=S
+"3,3,4-trimethylhexane",333.0,19.44,CCC(C)C(C)(C)CC
+methyl octanoate,373.0,19.91,CCCCCCCC(=O)OC
+N-nitirosodiethylamine,313.0,29.7,CCN(CC)N=O
+1-trydecyne,293.0,27.56,CCCCCCCCCCCC#C
+dipropyl methylphosphonate,293.0,28.57,CCCOP(=O)(C)OCCC
+2-pentyl-pyridine,358.0,24.61,CCCCCC1=CC=CC=N1
+Toluene,373.0,19.01,CC1=CC=CC=C1
+1-ethylnaphthalene,313.0,36.44,CCC1=CC=CC2=CC=CC=C21
+heptylamine,323.0,22.05,CCCCCCCN
+glycerol trioctanoate,293.0,29.21,CCCCCCCC(=O)OCC(COC(=O)CCCCCCC)OC(=O)CCCCCCC
+ethyl 3-heptyloxypropionate,333.0,24.42,CCCCCCCOCCC(=O)OCC
+1-bromodecane,293.0,29.55,CCCCCCCCCCBr
+butyl trichloroacetate,363.0,23.44,CCCCOC(=O)C(Cl)(Cl)Cl
+"2,4,6-trichlorophenol",373.0,34.53,C1=C(C=C(C(=C1Cl)O)Cl)Cl
+isopropyl phenyl ether,303.0,29.76,CC(C)OC1=CC=CC=C1
+ethyl 2-naphthaleneacetate,313.0,38.66,CCOC(=O)CC1=CC2=CC=CC=C2C=C1
+"1,2-dibromoethane",358.0,31.63,C(CBr)Br
+butyl sulfide,288.0,27.69,CCCCSCCCC
+dihexyl ethyl phosphonate,293.0,28.07,CCCCCCOP(CC)OCCCCCC
+isopentyl formate,323.0,21.83,CC(C)CCOC=O
+cyclopentane,323.0,18.22,C1CCCC1
+p-chloranisole,443.0,30.8,COC1=CC=C(C=C1)Cl
+1-nitropentane,343.0,22.67,CCCCC[N+](=O)[O-]
+diethyl dextro-tartrate,313.0,35.97,C(C(C(C(O)O)O)OCC)OCC
+hexanenitrile,313.0,26.01,CCCCCC#N
+"2-ethoxy-4-methyl-1,2,3-dioxaphospholane",293.0,27.75,CCOP1OCC(O1)C
+3-ethylpentane,298.0,19.94,CCC(CC)CC
+"4,4-azoxydianisole",393.0,38.31,COC1=CC=C(C=C1)N=[N+](C2=CC=C(C=C2)OC)[O-]
+pentachloroethane,288.0,35.32,C(C(Cl)(Cl)Cl)(Cl)Cl
+"1,1-dipentylhydrazine",303.0,26.01,CCCCCN(CCCCC)N
+N-nitrosodipentylamine,333.0,26.91,CCCCCN(CCCCC)N=O
+butyl isobutyrate,313.0,22.51,CCCCOC(=O)C(C)C
+propyl butyrate,283.0,26.06,CCCC(=O)OCCC
+1-chlorodecane,293.0,28.89,CCCCCCCCCCCl
+3-heptyl-pyridine,313.0,29.46,CCCCCCCC1=CN=CC=C1
+4-octanone,318.0,24.0,CCCCC(=O)CCC
+"2,3,4-trimethylhexane",333.0,19.08,CCC(C)C(C)C(C)C
+3-octanone,298.0,26.19,CCCCCC(=O)CC
+"2-propyn-1-ol, acetate",313.0,30.2,CC(=O)OCC#C
+trans-decahydro-2methylenenapthalene,353.0,25.3,CC1CCCC2C1CCCC2
+Butyl Acetate,373.0,16.87,CCCCOC(=O)C
+"3-methyl-4-(2,2,6-trimethylcyclohexyl)-2-butanol",323.0,28.42,CC1CCCC(C)(C)C1CC(C)C(C)O
+hexylamine,323.0,23.2,CCCCCCN
+pyrrolidine,293.0,29.65,C1CCNC1
+butyl sulfite,288.0,29.26,CCCCOS(=O)OCCCC
+diethyl ethylmalonate,343.0,24.42,CCC(C(=O)OCC)C(=O)OCC
+dipentyl adipate,343.0,26.91,CCCCCOC(=O)CCCCC(=O)OCCCCC
+anethol,293.0,35.14,CC=CC1=CC=C(C=C1)OC
+N-nitrosodimethylamine,288.0,33.58,CN(C)N=O
+N-nitirosodiethylamine,343.0,26.78,CCN(CC)N=O
+3-pentyloxypropionitrile,293.0,30.36,CCCCCOCCC#N
+heptyl 3-butoxypropionate,333.0,25.0,CCCCCCCOC(=O)CCOCCCC
+alpha-(o-chlorophenyl)-p-cresol benzoate,293.0,42.88,C1=CC=C(C=C1)C(=O)OC2=CC=C(C=C2)CC3=CC=CC=C3Cl
+methyl hexanoate,323.0,23.24,CCCCCC(=O)OC
+"1,1-diethylhydrazine",313.0,22.79,CCN(CC)N
+"N,N-diisobutylaniline",323.0,28.16,CC(C)CN(CC(C)C)C1=CC=CC=C1
+ethyl octanoate,293.0,27.44,CCCCCCCC(=O)OCC
+dibutyl carbonate,313.0,25.31,CCCCOC(=O)OCCCC
+"2,3-dimethyl-2-butanol",378.0,15.8,CC(C)C(C)(C)O
+3-methoxypropionitrile,323.0,32.33,COCCC#N
+tribenzylamine,368.0,33.35,C1=CC=C(C=C1)CN(CC2=CC=CC=C2)CC3=CC=CC=C3
+propyl sulfide,363.0,19.04,CCCSCCC
+diethyl phosphonate,313.0,28.88,CCO[P+](=O)OCC
+methyl thiocyanate,323.0,34.13,CSC#N
+"1,5-diiodopentane",358.0,38.44,C(CCI)CCI
+Ethyl p-hydroxybenzoate,393.0,33.68,CCOC(=O)C1=CC=C(C=C1)O
+4-chloro-4-methylnonane,273.0,28.85,CCCCCC(C)(CCC)Cl
+1-octanethiol,323.0,25.32,CCCCCCCCS
+heptyl picolinate,313.0,31.65,CCCCCCCOC(=O)C1=CC=CC=N1
+3-(dipropylamino)-propionitrile,298.0,28.57,CCCN(CCC)CCC#N
+1-phenyl-3-pentanone,343.0,31.46,CCC(=O)CCC1=CC=CC=C1
+cyclopentane,283.0,23.34,C1CCCC1
+ethyl butyrate,333.0,20.28,CCCC(=O)OCC
+methyl propionate,323.0,21.29,CCC(=O)OC
+n-propylaniline,323.0,31.94,CCCNC1=CC=CC=C1
+isopropyl acetate,353.0,15.86,CC(C)OC(=O)C
+dibutoxymethane,313.0,22.81,CCCCOCOCCCC
+1-pentyl stearate,353.0,24.65,CCCCCCCCCCCCCCCCCC(=O)OCCCCC
+4-methyl-4-decanol,318.0,24.38,CCCCCCC(C)(CCC)O
+butyl dodecanoate,338.0,25.19,CCCCCCCCCCCC(=O)OCCCC
+dipentyl phthalate,313.0,29.6,CCCCCOC(=O)C1=CC=CC=C1C(=O)OCCCCC
+1-bromohexane,353.0,22.07,CCCCCCBr
+"4-(2,2,6-trimethylcyclohexyl)-2-butanol",303.0,30.4,CC1CCCC(C1CCC(C)O)(C)C
+dipropyl ethylmalonate,343.0,24.26,CCCOC(=O)C(CC)C(=O)OCCC
+butyl hydrocinnamate,353.0,27.89,CCCCOC(=O)CCC1=CC=CC=C1

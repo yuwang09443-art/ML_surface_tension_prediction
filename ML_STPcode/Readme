@@ -1,0 +1,4 @@
+conda create -n dnn_env python=3.10
+conda activate dnn_env
+pip install -r requirement.txt
+python frontend.py
